@@ -15,6 +15,7 @@
 - 💻 Building projects across data, machine learning, and full-stack development
 - 🧠 A fast learner with strong interests in problem-solving, management, and technology
 - 🚀 Always learning, experimenting, and looking for opportunities to turn ideas into practical solutions
+-  🐙 Looking to connect with professionals for knowledge exchange, internships and open-source collaboration—let's build together! 
 
 ---
 

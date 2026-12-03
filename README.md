@@ -78,7 +78,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Fahmiya006&label=Profile%20Views&color=2E9EF7&style=flat" alt="Profile Views" />
 </p>
-
+<p align="center">
+ <img src="https://ghchart.rshah.org/2E9EF7/Fahmiya006" alt="Contribution graph" />
+</p>
 ---
 
 <p align="center"><i>⭐️ Open to opportunities in Business Analytics, Data Science &amp; Software Development ⭐️</i></p>

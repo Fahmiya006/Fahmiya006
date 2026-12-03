@@ -67,15 +67,12 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub at a Glance
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Fahmiya006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahmiya006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fahmiya006&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <img src="https://img.shields.io/github/followers/Fahmiya006?style=for-the-badge&logo=github&color=2E9EF7" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Fahmiya006?style=for-the-badge&logo=github&color=2E9EF7&affiliations=OWNER" alt="Stars" />
+  <img src="https://img.shields.io/github/search/Fahmiya006/Fahmiya006/Python?style=for-the-badge&label=Python%20mentions&color=3776AB" alt="Python" />
 </p>
 
 <p align="center">
